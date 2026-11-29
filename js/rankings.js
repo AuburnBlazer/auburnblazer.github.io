@@ -19,11 +19,11 @@ function filterConference()
 
         if (filter === "All" || conf === filter)
         {
-            rows[i].style.display = "";
+            rows[i].style.visibility = "";
         }
         else
         {
-            rows[i].style.display = "none";
+            rows[i].style.visibility = "hidden";
         }
     }
 }
