@@ -141,6 +141,7 @@ function populateTeam(team, prefix) {
 
         Rank: "rank",
         Rating: "rating",
+        SORRank: "sorRank",
 
         Q1: "q1",
         Q2: "q2",
